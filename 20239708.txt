@@ -1,3 +1,0 @@
-Student ID: 20239708
-Hello Github!
-This is my first commit.
